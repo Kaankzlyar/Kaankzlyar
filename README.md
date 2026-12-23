@@ -16,11 +16,10 @@
 ---
 
 ### 👨‍💻 About Me
-I am a **Computer Engineer** (Graduated June 2026) with a focus on building high-performance mobile and web ecosystems. I specialize in bridging the gap between robust backend architectures and high-fidelity user interfaces.
+I am a **Computer Engineer** with a focus on building high-performance mobile and web ecosystems. I specialize in bridging the gap between robust backend architectures and high-fidelity user interfaces.
 
-- 🚀 **Upcoming:** Heading to **FEUP (University of Porto)** for a Research Internship this summer.
-- 🔬 **Senior Thesis:** Developing an automated behavior analysis system for mice using **OpenCV** and **DeepLabCut**.
-- 📱 **Current Work:** Mobile Dev at a software firm in Denizli & remote projects for **Madeira Unlocked**.
+- 🔬 **Senior Thesis:** Developed an automated behavior analysis system for mice using **OpenCV** and **DeepLabCut**.
+- 📱 **Current Work:** Research Intern in the **FEUP (University of Porto)**.
 - 🌍 **Experience:** Erasmus+ (University of Maribor).
 
 ---
